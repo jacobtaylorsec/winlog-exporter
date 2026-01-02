@@ -1,0 +1,23 @@
+# Python bytecode / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code / editor settings
+.vscode/
+
+# Windows noise
+Thumbs.db
+Desktop.ini
+
+# Exported output (avoid committing log exports)
+examples/*.csv
+examples/*.json
+*.csv
+*.json
